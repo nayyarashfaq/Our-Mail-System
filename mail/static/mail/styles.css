@@ -1,0 +1,43 @@
+textarea {
+    min-height: 400px;
+}
+.style1{
+    font-weight: bold;
+}
+.style2{
+    margin-left: 3px;
+    margin-right: 5px;
+    color: black;
+}
+.style3{
+    border: 2px solid black;
+    justify-content: space-between;
+    display: flex;
+  padding: 5px;
+}
+.style4{
+    color: #282828;
+}
+.container {
+    max-width: 95%;
+}
+.cursor{
+    cursor: pointer;
+}
+.style5{
+    background-color: white;
+    color: blue;
+    border:1px solid blue;
+    border-radius: 5px;
+}
+.style6{
+    justify-content: space-between;
+    display: flex;
+    width: 25%;
+}
+.bgW{
+    background-color: white;
+}
+.bgG{
+    background-color: gray;
+}
